@@ -1,0 +1,1 @@
+Testing GitHub email notifications with HTML in commit messages
